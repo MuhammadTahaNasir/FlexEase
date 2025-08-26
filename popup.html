@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <title>FlexEase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="title">
+            <img src="src/logo.png" alt="FlexEase Logo" class="logo">
+            FlexEase
+        </div>
+
+        <div class="info-text">All data is stored locally, your privacy is our priority!</div>
+
+        <form id="form">
+            <label class="label" for="rollNo">Roll No:</label>
+            <input type="text" id="rollNo" class="input-field" maxlength="8" required>
+            <div id="rollNoError" class="error-message">Invalid Roll No. format!</div>
+
+            <label class="label" for="password">Password:</label>
+            <input type="password" id="password" class="input-field" required>
+
+            <button type="submit" class="submit-button">Save & Login</button>
+        </form>
+
+        <div id="status" class="status-message"></div>
+
+        <button id="deleteData" class="delete-button">Delete Data</button>
+
+        <div class="default-page-text">Default Page:</div>
+        <div class="radio-buttons">
+            <input type="radio" id="home" name="defaultPage" value="Home">
+            <label for="home">Home</label>
+            <input type="radio" id="marks" name="defaultPage" value="Marks">
+            <label for="marks">Marks</label>
+            <input type="radio" id="attendance" name="defaultPage" value="Attendance">
+            <label for="attendance">Attendance</label>
+            <input type="radio" id="transcript" name="defaultPage" value="Transcript">
+            <label for="transcript">Transcript</label>
+        </div>
+
+        <div class="footer">
+            Made by: <span>terry</span>
+        </div>
+    </div>
+</body>
+<script src="popup.js"></script>
+
+</html>
